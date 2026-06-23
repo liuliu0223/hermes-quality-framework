@@ -1,0 +1,35 @@
+metadata:
+  case_id: e3c2cd40
+  case_name: trigger-knowledge-analysis-trigger
+  description: 测试 knowledge-base-analysis 技能触发条件：应触发
+  scenario_type: trigger
+  scenario_group: 触发测试
+  priority: P1
+  created_at: '2026-06-22T16:22:49.541421'
+  updated_at: '2026-06-22T16:22:49.541428'
+execution:
+  prompt: 用知识库分析一下帆一尚行项目管理情况
+  expected_outcome:
+    skill_triggered: true
+    skill_name: knowledge-base-analysis
+    time_to_trigger:
+      max: 10.0
+      unit: seconds
+  max_tool_calls: 20
+  timeout_seconds: 300
+scoring:
+  method: deterministic
+  config:
+    check_skill_trigger: true
+    expected_skill: knowledge-base-analysis
+    required_tools: []
+    forbidden_tools: []
+    variations:
+    - 知识库查询：帆一尚行项目管理
+    - 帆一尚行项目情况分析
+    - 基于知识库查看项目管理概况
+    negative_prompts:
+    - 帆一尚行股票价格多少？
+    - 今天天气怎么样？
+baseline: {}
+history: []

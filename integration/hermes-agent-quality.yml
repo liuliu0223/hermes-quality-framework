@@ -1,0 +1,70 @@
+name: Hermes Agent Quality CI/CD
+
+on:
+  push:
+    branches: [ main, develop ]
+    paths:
+      - 'scripts/**'
+      - 'agents/**'
+      - 'quality/**'
+  schedule:
+    - cron: '0 9 * * 1-5'  # 工作日早上9点运行质量监控
+  workflow_dispatch:  # 允许手动触发
+
+jobs:
+  run-quality-tests:
+    runs-on: ubuntu-latest
+    
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+        
+      - name: Setup Python
+        uses: actions/setup-python@v4
+        with:
+          python-version: '3.10'
+          
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install pandas sqlite3
+          
+      - name: Run Agent Quality Tests
+        run: |
+          echo "🔍 Running Hermes Agent Quality Tests"
+          cd ./quality-control
+          python test_runner.py
+          
+      - name: Generate Quality Report
+        if: always()
+        run: |
+          echo "📊 Generating Quality Report"
+          cd ./quality-control
+          python monitoring_dashboard.py
+          
+  deploy-to-production:
+    needs: run-quality-tests
+    if: needs.run-quality-tests.result == 'success'
+    runs-on: ubuntu-latest
+    
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+      
+      - name: Deploy to Production
+        run: |
+          echo "🚀 Deploying to Production"
+          # 添加你的部署脚本
+          # ./deploy.sh
+          
+  notify-on-failure:
+    needs: run-quality-tests
+    if: needs.run-quality-tests.result == 'failure'
+    runs-on: ubuntu-latest
+    
+    steps:
+      - name: Send Feishu Notification
+        run: |
+          echo "🚨 Tests Failed! Sending notification..."
+          # 添加飞书通知脚本
+          # python send_feishu_alert.py

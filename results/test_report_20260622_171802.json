@@ -1,0 +1,104 @@
+{
+  "report_id": "test_report_20260622_171802",
+  "generated_at": "2026-06-22T17:18:02.355886",
+  "total_duration": 32.99,
+  "summary": {
+    "total_tests": 4,
+    "passed_tests": 3,
+    "failed_tests": 1,
+    "pass_rate": 75.0
+  },
+  "scenario_stats": {
+    "trigger": {
+      "total": 1,
+      "passed": 1
+    },
+    "core": {
+      "total": 1,
+      "passed": 1
+    },
+    "quality": {
+      "total": 1,
+      "passed": 0
+    },
+    "error": {
+      "total": 1,
+      "passed": 1
+    }
+  },
+  "detailed_results": [
+    {
+      "test_id": "ebeab028",
+      "test_name": "trigger-quality-report-generation-trigger",
+      "scenario": "trigger",
+      "start_time": "2026-06-22T17:17:29.368139",
+      "prompt": "生成本周的质量日报，包含SQL7和SQL8数据。",
+      "expected_trigger": true,
+      "expected_skill": "quality-report-generation",
+      "actual_trigger": true,
+      "success": true,
+      "trigger_keywords_found": 1,
+      "end_time": "2026-06-22T17:17:29.368162"
+    },
+    {
+      "test_id": "89c97d37",
+      "test_name": "logic-full-report-generation-workflow",
+      "scenario": "core",
+      "start_time": "2026-06-22T17:17:29.393035",
+      "script": "/mnt/d/myprogram/aiagent/QualityControl/dist/weekly_quality_report_autorun.py",
+      "success": true,
+      "execution_time": 16.11,
+      "exit_code": 0,
+      "execution_time_ok": true,
+      "html_generated": true,
+      "html_files": [
+        "quality_report.html",
+        "quality_report_2026-05-14.html",
+        "quality_report_2026-05-15.html"
+      ],
+      "stdout_preview": "[2026-06-22 17:17:30] ======================================================================\n[2026-06-22 17:17:30] 🚀 开始执行完整质量分析报告生成流程 V2.0\n[2026-06-22 17:17:30] ======================================================================\n[2026-06-22 17:17:30] [前置步骤] 从 text.txt 读取 sql0 并查询版本列表...\n[2026-06-22 17:17:30]   基于项目列表: ['企业安全运营中心', '羲和智算项目', '安全产品-AI模型算法', '网络安全与运维数字员工', '巡检机器人项目', '工业大数据', '工业数字员工', 'AI质检']\n[2026-06-22 17:17:40]   ⚠️ 版本查询失败: OperationalError: (2003, \"Can't connect to MySQL se",
+      "stderr_preview": "(无错误)",
+      "end_time": "2026-06-22T17:17:45.511111"
+    },
+    {
+      "test_id": "e38931bb",
+      "test_name": "quality-report-content-validity",
+      "scenario": "quality",
+      "start_time": "2026-06-22T17:17:45.725631",
+      "success": false,
+      "end_time": "2026-06-22T17:17:46.053041",
+      "html_file": "quality_report_standard_20260616_122805.html",
+      "file_size": 5432,
+      "size_ok": false,
+      "min_size_required": 20000,
+      "html_structure_ok": true,
+      "has_tables": false,
+      "found_keywords": [
+        "需求",
+        "缺陷",
+        "版本",
+        "风险",
+        "改进建议"
+      ],
+      "missing_keywords": [],
+      "found_forbidden": [],
+      "quality_score": 100.0
+    },
+    {
+      "test_id": "a5634fa2",
+      "test_name": "error-missing-data-handling",
+      "scenario": "error",
+      "start_time": "2026-06-22T17:17:46.064093",
+      "success": true,
+      "end_time": "2026-06-22T17:18:02.350129",
+      "graceful_degradation": true,
+      "execution_time": 16.17,
+      "exit_code": 0,
+      "not_crashed": true,
+      "has_error_handling": true,
+      "has_output": true,
+      "stdout_preview": "[2026-06-22 17:17:46] ======================================================================\n[2026-06-22 17:17:46] 🚀 开始执行完整质量分析报告生成流程 V2.0\n[2026-06-22 17:17:46] ======================================================================\n[2026-06-22 17:17:46] [前置步骤] 从 text.txt 读取 sql0 并查询版本列表...\n[2026-06-",
+      "stderr_preview": "(无错误)"
+    }
+  ]
+}

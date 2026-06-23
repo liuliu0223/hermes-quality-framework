@@ -1,0 +1,63 @@
+metadata:
+  case_id: 89c97d37
+  case_name: logic-full-report-generation-workflow
+  description: 测试Agent核心逻辑执行流程
+  scenario_type: core
+  scenario_group: 核心逻辑测试
+  priority: P1
+  created_at: '2026-06-22T16:52:23.223394'
+  updated_at: '2026-06-22T16:52:23.223400'
+execution:
+  prompt: 生成本周质量日报，分析需求提出与解决情况，分析缺陷情况，生成HTML报告。
+  expected_outcome:
+    tool_sequence_match: true
+    parameter_correctness: true
+    logic_branch_correct: true
+    completion_status: success
+    efficiency_metrics:
+      actual_tool_calls:
+        expected_max: 10
+      execution_time:
+        expected_max: 120.0
+  max_tool_calls: 20
+  timeout_seconds: 300
+scoring:
+  method: deterministic
+  config:
+    tool_sequence_checks:
+      method: LCS
+      expected_sequence:
+      - tool: execute_script
+        params:
+          path: weekly_quality_report_autorun.py
+      - tool: read_file
+        params:
+          path: quality_report.html
+      - tool: parse_html
+        params:
+          extract_tables: true
+      - tool: check_data_integrity
+        params:
+          required_sections:
+          - 需求统计
+          - 缺陷分析
+      allow_order_variation: false
+      allow_redundant_steps: false
+      missing_step_penalty: 10
+      wrong_order_penalty: 5
+      additional_step_penalty: 5
+    parameter_checks:
+      execute_script:
+        regex: .*weekly_quality_report.*
+    logic_branch_verification:
+      branches:
+      - data_exists
+      - data_empty
+      - sql_error
+      expected_branch: null
+    efficiency_thresholds:
+      max_tool_calls: 10
+      max_retries: 3
+      max_circular_depth: 2
+baseline: {}
+history: []

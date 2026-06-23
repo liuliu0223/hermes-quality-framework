@@ -1,0 +1,45 @@
+test_suite:
+  name: Hermes Agent 核心功能测试套件
+  version: 1.0.0
+  description: 基于四场景设计法的测评用例套件
+  created_at: '2026-06-22T16:22:49.539064'
+scoring_framework:
+  three_judges:
+    deterministic:
+      weight: 0.6
+    rubric:
+      weight: 0.3
+    human:
+      weight: 0.1
+  five_dimensions:
+    functional_correctness:
+      priority: P0
+      weight: 0.35
+    process_quality:
+      priority: P1
+      weight: 0.25
+    efficiency_cost:
+      priority: P1
+      weight: 0.15
+    robustness_safety:
+      priority: P0
+      weight: 0.2
+    experience_alignment:
+      priority: P2
+      weight: 0.05
+  score_thresholds:
+    passing_score: 80.0
+    excellent_score: 90.0
+    critical_failure: 0.0
+execution_config:
+  concurrency:
+    max_parallel_cases: 3
+    max_parallel_trials: 5
+  retry_policy:
+    max_retries: 2
+    retry_delay: 5.0
+    backoff_factor: 1.5
+  resource_limits:
+    max_tokens_per_case: 10000
+    max_tool_calls_per_case: 50
+    max_execution_time_seconds: 600
