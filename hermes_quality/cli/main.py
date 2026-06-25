@@ -7,8 +7,8 @@ import sys
 from pathlib import Path
 from datetime import datetime
 
-from ..engine import QualityEngine
-from ..scorecard import ScorecardGenerator
+from hermes_quality.engine import QualityEngine
+from hermes_quality.scorecard import ScorecardGenerator
 
 
 def create_parser():

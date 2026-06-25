@@ -5,7 +5,7 @@ from dataclasses import dataclass, field
 from pathlib import Path
 from typing import Dict, List, Optional, Any
 from datetime import datetime
-from ..engine import QualityEngine, QualityResult
+from hermes_quality.engine import QualityEngine, QualityResult
 
 
 @dataclass
