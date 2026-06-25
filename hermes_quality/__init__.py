@@ -22,4 +22,19 @@ __version__ = "0.1.0"
 __author__ = "Hermes Community"
 __email__ = "community@hermes-agent.dev"
 
-__all__ = ["__version__", "analyze", "score", "templates"]
+from hermes_quality.engine import QualityEngine, QualityMetric, QualityResult
+from hermes_quality.scorecard import Scorecard, ScorecardGenerator
+from hermes_quality.sdk import QualitySDK
+
+__all__ = [
+    "__version__",
+    "QualityEngine",
+    "QualityMetric",
+    "QualityResult",
+    "Scorecard",
+    "ScorecardGenerator",
+    "QualitySDK",
+    "analyze",
+    "score",
+    "templates",
+]
