@@ -195,7 +195,7 @@ class QualityMonitor:
         html_report = self._generate_html_report(report)
         
         # 保存报告
-        report_dir = Path("/home/liubin/Hermes-Agent-Quality-System/reports/weekly")
+        report_dir = Path("/home/[ANONYMIZED_USER]/Hermes-Agent-Quality-System/reports/weekly")
         report_dir.mkdir(parents=True, exist_ok=True)
         
         html_file = report_dir / f"monitoring_report_{current_time.strftime('%Y%m%d_%H%M%S')}.html"
@@ -528,7 +528,7 @@ class QualityMonitor:
         </div>
         
         <div class="footer">
-            报告生成自动化: Hermes Agent质量监控系统 | 方法论: 腾讯TEG Agent测评体系 | 技术支持: PMO团队
+            报告生成自动化: Hermes Agent质量监控系统 | 方法论: AI Agent测试框架 Agent测评体系 | 技术支持: PMO团队
         </div>
     </div>
 </body>
@@ -542,7 +542,7 @@ def main():
     print("=" * 60)
     
     # 初始化监控器
-    monitor = QualityMonitor("/home/liubin/Hermes-Agent-Quality-System/quality_baselines.db")
+    monitor = QualityMonitor("/home/[ANONYMIZED_USER]/Hermes-Agent-Quality-System/quality_baselines.db")
     
     # 查看数据库中的基线
     cursor = monitor.conn.cursor()

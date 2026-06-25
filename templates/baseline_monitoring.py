@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 Hermes Agent 效能基线监控系统
-基于腾讯TEG测评方法论的基线管理实践
+基于AI Agent测试框架测评方法论的基线管理实践
 
 核心功能：
 1. 性能基线管理 - 延迟、Token、工具调用统计

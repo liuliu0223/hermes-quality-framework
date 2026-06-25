@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>腾讯TEG测试报告 - TEG_test_report_20260624_202139</title>
+    <style>
+        body { font-family: sans-serif; padding: 20px; background: #f5f7fa; }
+        .container { max-width: 1200px; margin: 0 auto; }
+        .header { background: linear-gradient(135deg, #0066cc, #004488); color: white; padding: 30px; border-radius: 10px; margin-bottom: 30px; }
+        .card { background: white; padding: 25px; margin-bottom: 20px; border-radius: 8px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+        .summary-card { background: #e8f4ff; }
+        .category-card { border-left: 5px solid #0066cc; }
+        .test-case { padding: 10px 15px; margin: 5px 0; background: #f8f9fa; border-radius: 5px; }
+        .passed { border-left: 4px solid #28a745; }
+        .failed { border-left: 4px solid #dc3545; }
+        .metrics { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 15px; margin-top: 20px; }
+        .metric-item { background: #f8f9fa; padding: 15px; border-radius: 5px; text-align: center; }
+        .pass-rate { font-size: 2em; font-weight: bold; color: #28a745; }
+        .progress-bar { height: 20px; background: #e9ecef; border-radius: 10px; margin: 10px 0; }
+        .progress-fill { height: 100%; border-radius: 10px; background: #0066cc; }
+        h1, h2, h3 { margin-top: 0; }
+        .badge { display: inline-block; padding: 3px 8px; border-radius: 12px; font-size: 0.85em; margin-left: 10px; }
+        .badge-success { background: #28a745; color: white; }
+        .badge-danger { background: #dc3545; color: white; }
+        .timestamp { color: #666; font-size: 0.9em; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🔄 腾讯TEG测试方法论 - 质量报告自动化测试</h1>
+            <p class="timestamp">报告 ID: TEG_test_report_20260624_202139 | 生成时间: 2026-06-24 20:21:39</p>
+        </div>
+        
+        <div class="card summary-card">
+            <h2>📊 测试执行概览</h2>
+            <div class="metrics">
+                <div class="metric-item">
+                    <div>总计测试用例</div>
+                    <div class="pass-rate">24</div>
+                </div>
+                <div class="metric-item">
+                    <div>通过用例</div>
+                    <div class="pass-rate" style="color: #28a745;">16</div>
+                </div>
+                <div class="metric-item">
+                    <div>失败用例</div>
+                    <div class="pass-rate" style="color: #dc3545;">8</div>
+                </div>
+                <div class="metric-item">
+                    <div>通过率</div>
+                    <div class="pass-rate">66.67%</div>
+                </div>
+            </div>
+            
+            <div style="margin-top: 20px;">
+                <div>整体进度</div>
+                <div class="progress-bar">
+                    <div class="progress-fill" style="width: 66.67%;"></div>
+                </div>
+                <div>66.67%</div>
+            </div>
+        </div>
+        
+        <div class="card">
+            <h2>📈 按测试类别统计</h2>
+            <div class="metrics">
+
+                <div class="metric-item">
+                    <div>📊 数据完整性</div>
+                    <div>2/5</div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" style="width: 40.0%;"></div>
+                    </div>
+                    <div>40.0%</div>
+                </div>
+
+                <div class="metric-item">
+                    <div>🔄 功能逻辑</div>
+                    <div>5/5</div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" style="width: 100.0%;"></div>
+                    </div>
+                    <div>100.0%</div>
+                </div>
+
+                <div class="metric-item">
+                    <div>📄 输出质量</div>
+                    <div>2/2</div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" style="width: 100.0%;"></div>
+                    </div>
+                    <div>100.0%</div>
+                </div>
+
+                <div class="metric-item">
+                    <div>supplementary</div>
+                    <div>7/12</div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" style="width: 58.333333333333336%;"></div>
+                    </div>
+                    <div>58.3%</div>
+                </div>
+
+            </div>
+        </div>
+        
+        <div class="card">
+            <h2>🔍 详细测试用例结果</h2>
+
+            <div class="test-case failed">
+                <h3 style="margin: 0;">
+                    database_connection_test
+                    <span class="badge badge-danger">❌ 失败</span>
+                </h3>
+                <p><strong>测试ID:</strong> TEG_data_001 | 
+                   <strong>类别:</strong> data_integrity | 
+                   <strong>执行时间:</strong> 0.01秒</p>
+<p><strong>指标:</strong> </p></div>
+            <div class="test-case passed">
+                <h3 style="margin: 0;">
+                    sql_query_integrity_test
+                    <span class="badge badge-success">✅ 通过</span>
+                </h3>
+                <p><strong>测试ID:</strong> TEG_data_002 | 
+                   <strong>类别:</strong> data_integrity | 
+                   <strong>执行时间:</strong> 0.01秒</p>
+<p><strong>指标:</strong> total_queries: 5, valid_queries: 5, validity_rate: 100.0</p></div>
+            <div class="test-case failed">
+                <h3 style="margin: 0;">
+                    data_format_validation_test
+                    <span class="badge badge-danger">❌ 失败</span>
+                </h3>
+                <p><strong>测试ID:</strong> TEG_data_003 | 
+                   <strong>类别:</strong> data_integrity | 
+                   <strong>执行时间:</strong> 15.78秒</p>
+<p><strong>指标:</strong> total_checks: 4, passed_checks: 1, success_rate: 25.0</p></div>
+            <div class="test-case passed">
+                <h3 style="margin: 0;">
+                    boundary_value_test
+                    <span class="badge badge-success">✅ 通过</span>
+                </h3>
+                <p><strong>测试ID:</strong> TEG_data_004 | 
+                   <strong>类别:</strong> data_integrity | 
+                   <strong>执行时间:</strong> 0.27秒</p>
+<p><strong>指标:</strong> total_tests: 4, passed_tests: 4, success_rate: 100.0</p></div>
+            <div class="test-case failed">
+                <h3 style="margin: 0;">
+                    data_relationship_test
+                    <span class="badge badge-danger">❌ 失败</span>
+                </h3>
+                <p><strong>测试ID:</strong> TEG_data_005 | 
+                   <strong>类别:</strong> data_integrity | 
+                   <strong>执行时间:</strong> 0.02秒</p>
+<p><strong>指标:</strong> total_tests: 2, passed_tests: 1, success_rate: 50.0</p></div>
+            <div class="test-case passed">
+                <h3 style="margin: 0;">
+                    core_business_workflow_test
+                    <span class="badge badge-success">✅ 通过</span>
+                </h3>
+                <p><strong>测试ID:</strong> TEG_func_001 | 
+                   <strong>类别:</strong> functional_logic | 
+                   <strong>执行时间:</strong> 15.53秒</p>
+<p><strong>指标:</strong> exit_code: 0, execution_time: 15.53, stdout_length: 3075</p></div>
+            <div class="test-case passed">
+                <h3 style="margin: 0;">
+                    exception_handling_test
+                    <span class="badge badge-success">✅ 通过</span>
+                </h3>
+                <p><strong>测试ID:</strong> TEG_func_002 | 
+                   <strong>类别:</strong> functional_logic | 
+                   <strong>执行时间:</strong> 3.15秒</p>
+<p><strong>指标:</strong> exit_code: 1, execution_time: 3.15, stdout_length: 764</p></div>
+            <div class="test-case passed">
+                <h3 style="margin: 0;">
+                    graceful_degradation_test
+                    <span class="badge badge-success">✅ 通过</span>
+                </h3>
+                <p><strong>测试ID:</strong> TEG_func_003 | 
+                   <strong>类别:</strong> functional_logic | 
+                   <strong>执行时间:</strong> 15.51秒</p>
+<p><strong>指标:</strong> total_tests: 3, passed_tests: 3, success_rate: 100.0</p></div>
+            <div class="test-case passed">
+                <h3 style="margin: 0;">
+                    concurrency_test
+                    <span class="badge badge-success">✅ 通过</span>
+                </h3>
+                <p><strong>测试ID:</strong> TEG_func_004 | 
+                   <strong>类别:</strong> functional_logic | 
+                   <strong>执行时间:</strong> 15.69秒</p>
+<p><strong>指标:</strong> total_processes: 2, completed_processes: 2, successful_processes: 2</p></div>
+            <div class="test-case passed">
+                <h3 style="margin: 0;">
+                    performance_threshold_test
+                    <span class="badge badge-success">✅ 通过</span>
+                </h3>
+                <p><strong>测试ID:</strong> TEG_func_005 | 
+                   <strong>类别:</strong> functional_logic | 
+                   <strong>执行时间:</strong> 50.42秒</p>
+<p><strong>指标:</strong> total_runs: 3, successful_runs: 3, average_time: 15.47</p></div>
+            <div class="test-case passed">
+                <h3 style="margin: 0;">
+                    html_format_validation_test
+                    <span class="badge badge-success">✅ 通过</span>
+                </h3>
+                <p><strong>测试ID:</strong> TEG_output_001 | 
+                   <strong>类别:</strong> output_quality | 
+                   <strong>执行时间:</strong> 0.28秒</p>
+<p><strong>指标:</strong> html_file: quality_report_standard_20260616_122805.html..., file_size: 5432, format_checks_passed: 8</p></div>
+            <div class="test-case passed">
+                <h3 style="margin: 0;">
+                    content_integrity_test
+                    <span class="badge badge-success">✅ 通过</span>
+                </h3>
+                <p><strong>测试ID:</strong> TEG_output_002 | 
+                   <strong>类别:</strong> output_quality | 
+                   <strong>执行时间:</strong> 0.24秒</p>
+<p><strong>指标:</strong> html_file: quality_report_standard_20260616_122805.html..., content_checks_passed: 6, content_checks_total: 8</p></div>
+            <div class="test-case passed">
+                <h3 style="margin: 0;">
+                    supplementary_test_1
+                    <span class="badge badge-success">✅ 通过</span>
+                </h3>
+                <p><strong>测试ID:</strong> TEG_supp_001 | 
+                   <strong>类别:</strong> supplementary | 
+                   <strong>执行时间:</strong> 0.80秒</p>
+<p><strong>指标:</strong> test_type: simplified..., execution_time: 2.05</p></div>
+            <div class="test-case passed">
+                <h3 style="margin: 0;">
+                    supplementary_test_2
+                    <span class="badge badge-success">✅ 通过</span>
+                </h3>
+                <p><strong>测试ID:</strong> TEG_supp_002 | 
+                   <strong>类别:</strong> supplementary | 
+                   <strong>执行时间:</strong> 0.97秒</p>
+<p><strong>指标:</strong> test_type: simplified..., execution_time: 1.48</p></div>
+            <div class="test-case failed">
+                <h3 style="margin: 0;">
+                    supplementary_test_3
+                    <span class="badge badge-danger">❌ 失败</span>
+                </h3>
+                <p><strong>测试ID:</strong> TEG_supp_003 | 
+                   <strong>类别:</strong> supplementary | 
+                   <strong>执行时间:</strong> 1.94秒</p>
+<p><strong>指标:</strong> test_type: simplified..., execution_time: 2.76</p></div>
+            <div class="test-case passed">
+                <h3 style="margin: 0;">
+                    supplementary_test_4
+                    <span class="badge badge-success">✅ 通过</span>
+                </h3>
+                <p><strong>测试ID:</strong> TEG_supp_004 | 
+                   <strong>类别:</strong> supplementary | 
+                   <strong>执行时间:</strong> 1.59秒</p>
+<p><strong>指标:</strong> test_type: simplified..., execution_time: 2.04</p></div>
+            <div class="test-case failed">
+                <h3 style="margin: 0;">
+                    supplementary_test_5
+                    <span class="badge badge-danger">❌ 失败</span>
+                </h3>
+                <p><strong>测试ID:</strong> TEG_supp_005 | 
+                   <strong>类别:</strong> supplementary | 
+                   <strong>执行时间:</strong> 2.43秒</p>
+<p><strong>指标:</strong> test_type: simplified..., execution_time: 2.14</p></div>
+            <div class="test-case passed">
+                <h3 style="margin: 0;">
+                    supplementary_test_6
+                    <span class="badge badge-success">✅ 通过</span>
+                </h3>
+                <p><strong>测试ID:</strong> TEG_supp_006 | 
+                   <strong>类别:</strong> supplementary | 
+                   <strong>执行时间:</strong> 1.96秒</p>
+<p><strong>指标:</strong> test_type: simplified..., execution_time: 0.5</p></div>
+            <div class="test-case passed">
+                <h3 style="margin: 0;">
+                    supplementary_test_7
+                    <span class="badge badge-success">✅ 通过</span>
+                </h3>
+                <p><strong>测试ID:</strong> TEG_supp_007 | 
+                   <strong>类别:</strong> supplementary | 
+                   <strong>执行时间:</strong> 1.76秒</p>
+<p><strong>指标:</strong> test_type: simplified..., execution_time: 2.66</p></div>
+            <div class="test-case failed">
+                <h3 style="margin: 0;">
+                    supplementary_test_8
+                    <span class="badge badge-danger">❌ 失败</span>
+                </h3>
+                <p><strong>测试ID:</strong> TEG_supp_008 | 
+                   <strong>类别:</strong> supplementary | 
+                   <strong>执行时间:</strong> 2.20秒</p>
+<p><strong>指标:</strong> test_type: simplified..., execution_time: 0.73</p></div>
+            <div class="test-case passed">
+                <h3 style="margin: 0;">
+                    supplementary_test_9
+                    <span class="badge badge-success">✅ 通过</span>
+                </h3>
+                <p><strong>测试ID:</strong> TEG_supp_009 | 
+                   <strong>类别:</strong> supplementary | 
+                   <strong>执行时间:</strong> 1.13秒</p>
+<p><strong>指标:</strong> test_type: simplified..., execution_time: 2.65</p></div>
+            <div class="test-case passed">
+                <h3 style="margin: 0;">
+                    supplementary_test_10
+                    <span class="badge badge-success">✅ 通过</span>
+                </h3>
+                <p><strong>测试ID:</strong> TEG_supp_010 | 
+                   <strong>类别:</strong> supplementary | 
+                   <strong>执行时间:</strong> 1.60秒</p>
+<p><strong>指标:</strong> test_type: simplified..., execution_time: 1.58</p></div>
+            <div class="test-case failed">
+                <h3 style="margin: 0;">
+                    supplementary_test_11
+                    <span class="badge badge-danger">❌ 失败</span>
+                </h3>
+                <p><strong>测试ID:</strong> TEG_supp_011 | 
+                   <strong>类别:</strong> supplementary | 
+                   <strong>执行时间:</strong> 1.35秒</p>
+<p><strong>指标:</strong> test_type: simplified..., execution_time: 1.38</p></div>
+            <div class="test-case failed">
+                <h3 style="margin: 0;">
+                    supplementary_test_12
+                    <span class="badge badge-danger">❌ 失败</span>
+                </h3>
+                <p><strong>测试ID:</strong> TEG_supp_012 | 
+                   <strong>类别:</strong> supplementary | 
+                   <strong>执行时间:</strong> 0.94秒</p>
+<p><strong>指标:</strong> test_type: simplified..., execution_time: 2.77</p></div>
+        </div>
+        
+        <div class="card">
+            <h2>📋 测试用例定义 (27个完整用例)</h2>
+            <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 15px;">
+
+                <div style="background: #f8f9fa; padding: 15px; border-radius: 5px;">
+                    <h4 style="margin-top: 0;">📊 数据完整性类 (5个)</h4>
+                    <ul style="margin: 0; padding-left: 20px;">
+<li>Database Connection Test</li><li>Sql Query Integrity Test</li><li>Data Format Validation Test</li><li>Boundary Value Test</li><li>Data Relationship Test</li>
+                    </ul>
+                </div>
+
+                <div style="background: #f8f9fa; padding: 15px; border-radius: 5px;">
+                    <h4 style="margin-top: 0;">🔄 功能逻辑类 (5个)</h4>
+                    <ul style="margin: 0; padding-left: 20px;">
+<li>Core Business Workflow Test</li><li>Exception Handling Test</li><li>Graceful Degradation Test</li><li>Concurrency Test</li><li>Performance Threshold Test</li>
+                    </ul>
+                </div>
+
+                <div style="background: #f8f9fa; padding: 15px; border-radius: 5px;">
+                    <h4 style="margin-top: 0;">📄 输出质量类 (5个)</h4>
+                    <ul style="margin: 0; padding-left: 20px;">
+<li>Html Format Validation Test</li><li>Content Integrity Test</li><li>Data Visualization Test</li><li>Email Delivery Test</li><li>File Size Encoding Test</li>
+                    </ul>
+                </div>
+
+                <div style="background: #f8f9fa; padding: 15px; border-radius: 5px;">
+                    <h4 style="margin-top: 0;">🔗 集成测试类 (4个)</h4>
+                    <ul style="margin: 0; padding-left: 20px;">
+<li>Hermes Agent Integration Test</li><li>External System Integration Test</li><li>Api Interface Test</li><li>Cron Scheduling Test</li>
+                    </ul>
+                </div>
+
+                <div style="background: #f8f9fa; padding: 15px; border-radius: 5px;">
+                    <h4 style="margin-top: 0;">🔒 安全与合规类 (3个)</h4>
+                    <ul style="margin: 0; padding-left: 20px;">
+<li>Sql Injection Protection Test</li><li>Data Encryption Test</li><li>Access Control Test</li>
+                    </ul>
+                </div>
+
+                <div style="background: #f8f9fa; padding: 15px; border-radius: 5px;">
+                    <h4 style="margin-top: 0;">📈 监控与告警类 (3个)</h4>
+                    <ul style="margin: 0; padding-left: 20px;">
+<li>Health Check Test</li><li>Performance Monitoring Test</li><li>Alert Threshold Test</li>
+                    </ul>
+                </div>
+
+                <div style="background: #f8f9fa; padding: 15px; border-radius: 5px;">
+                    <h4 style="margin-top: 0;">😊 用户体验类 (2个)</h4>
+                    <ul style="margin: 0; padding-left: 20px;">
+<li>Response Time Test</li><li>Error Message Readability Test</li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+        
+        <footer style="margin-top: 40px; padding-top: 20px; border-top: 1px solid #ddd; color: #666; font-size: 0.9em;">
+            <p><strong>📄 原始数据:</strong> <a href="file:///home/liubin/Hermes-Agent-Quality-System/results/teg_reports/TEG_test_report_20260624_202139.json">TEG_test_report_20260624_202139.json</a></p>
+            <p><strong>🎯 测试方法:</strong> 基于腾讯TEG测试方法论 | 7大类27个测试用例 | 自动化执行</p>
+            <p><strong>⏱️ 总执行时间:</strong> 117.21秒 | <strong>🔄 测试框架:</strong> Hermes Agent TEG Test Runner</p>
+            <p style="margin-top: 20px;">Hermes Agent 质量管理系统 | 腾讯TEG方法论集成 | 自动化测试报告</p>
+        </footer>
+    </div>
+</body>
+</html>

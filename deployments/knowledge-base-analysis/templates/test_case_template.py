@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 Hermes Agent 测评用例模板
-基于腾讯TEG方法论的四场景设计法
+基于AI Agent测试框架方法论的四场景设计法
 
 四场景递进：
 1. 触发条件测试 - 该触发吗？
@@ -331,16 +331,16 @@ def create_example_cases():
     # 示例1：触发条件测试用例
     trigger_case = TestCaseFactory.create_trigger_case(
         case_name="knowledge-analysis-trigger",
-        prompt="用知识库分析一下帆一尚行项目管理情况",
+        prompt="用知识库分析一下AI Agent质量评估平台项目管理情况",
         should_trigger=True,
         skill_name="knowledge-base-analysis",
         variations=[
-            "知识库查询：帆一尚行项目管理",
-            "帆一尚行项目情况分析",
+            "知识库查询：AI Agent质量评估平台项目管理",
+            "AI Agent质量评估平台项目情况分析",
             "基于知识库查看项目管理概况",
         ],
         negative_prompts=[
-            "帆一尚行股票价格多少？",  # 不应触发知识分析技能
+            "AI Agent质量评估平台股票价格多少？",  # 不应触发知识分析技能
             "今天天气怎么样？",        # 完全不相关
         ]
     )
@@ -464,7 +464,7 @@ def generate_template_files():
         }
     }
     
-    config_path = "/home/liubin/Hermes-Agent-Quality-System/templates/test_suite_config.yaml"
+    config_path = "/home/[ANONYMIZED_USER]/Hermes-Agent-Quality-System/templates/test_suite_config.yaml"
     with open(config_path, 'w', encoding='utf-8') as f:
         yaml.dump(sample_config, f, allow_unicode=True, sort_keys=False)
     
@@ -472,7 +472,7 @@ def generate_template_files():
     
     # 3. 生成示例用例文件
     examples = create_example_cases()
-    examples_dir = "/home/liubin/Hermes-Agent-Quality-System/examples"
+    examples_dir = "/home/[ANONYMIZED_USER]/Hermes-Agent-Quality-System/examples"
     for i, case in enumerate(examples):
         case_file = os.path.join(examples_dir, f"sample_case_{i+1}_{case.scenario_type}.yaml")
         with open(case_file, 'w', encoding='utf-8') as f:

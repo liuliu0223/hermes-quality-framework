@@ -1,6 +1,6 @@
 # 🎯 knowledge-base-analysis Agent质量评分卡
 
-## 📊 评分标准（基于腾讯TEG方法论）
+## 📊 评分标准（基于AI Agent测试框架方法论）
 
 | 维度 | 权重 | 评估方式 | 目标值 |
 |------|------|---------|--------|
@@ -69,4 +69,4 @@ improvement_actions:
 
 ---
 
-> **方法论文档**: [腾讯TEG Agent测评体系](obsidian://open?vault=技术笔记&file=AI Agent 与测评体系%2F2026-06-22_AI Agent 测评体系化实践_腾讯TEG.md)
+> **方法论文档**: [AI Agent测试框架 Agent测评体系](obsidian://open?vault=技术笔记&file=AI Agent 与测评体系%2F2026-06-22_AI Agent 测评体系化实践_AI Agent测试框架.md)

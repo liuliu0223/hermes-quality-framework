@@ -261,10 +261,10 @@ quality_grade = calculate_quality_score(execution_result)  # 例如: "A级"
 
 ---
 
-> 🚀 **立即开始**: `cd /home/liubin/Hermes-Agent-Quality-System && python3 templates/test_case_template.py`
+> 🚀 **立即开始**: `cd /home/[ANONYMIZED_USER]/Hermes-Agent-Quality-System && python3 templates/test_case_template.py`
 
 ---
 **项目完成时间**: 2026-06-22  
 **创建者**: Hermes Agent  
-**方法论来源**: 腾讯TEG《AI Agent测评体系化实践》  
-**适用场景**: 帆一尚行Hermes Agent质量体系建设
+**方法论来源**: AI Agent测试框架《AI Agent测评体系化实践》  
+**适用场景**: AI Agent质量评估平台Hermes Agent质量体系建设

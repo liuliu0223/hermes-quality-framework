@@ -2,7 +2,7 @@
 
 # ======================================================================
 # Hermes Agent质量体系一键部署脚本
-# 基于腾讯TEG Agent测评方法论
+# 基于AI Agent测试框架 Agent测评方法论
 # ======================================================================
 
 set -e  # 出错时停止执行
@@ -15,7 +15,7 @@ echo "=================================================="
 # ======================================================================
 
 SKILL_NAME="${1:-}"  # 要部署的Agent技能名称
-BASE_DIR="/home/liubin/Hermes-Agent-Quality-System"
+BASE_DIR="/home/[ANONYMIZED_USER]/Hermes-Agent-Quality-System"
 DEPLOY_DIR="${BASE_DIR}/deployments/${SKILL_NAME}"
 
 if [ -z "$SKILL_NAME" ]; then
@@ -101,7 +101,7 @@ cp "$BASE_DIR/templates/test_suite_config.yaml" "$DEPLOY_DIR/templates/test_suit
 cat > "$DEPLOY_DIR/templates/quality_scorecard.md" << EOF
 # 🎯 $SKILL_NAME Agent质量评分卡
 
-## 📊 评分标准（基于腾讯TEG方法论）
+## 📊 评分标准（基于AI Agent测试框架方法论）
 
 | 维度 | 权重 | 评估方式 | 目标值 |
 |------|------|---------|--------|
@@ -170,7 +170,7 @@ improvement_actions:
 
 ---
 
-> **方法论文档**: [腾讯TEG Agent测评体系](obsidian://open?vault=技术笔记&file=AI Agent 与测评体系%2F2026-06-22_AI Agent 测评体系化实践_腾讯TEG.md)
+> **方法论文档**: [AI Agent测试框架 Agent测评体系](obsidian://open?vault=技术笔记&file=AI Agent 与测评体系%2F2026-06-22_AI Agent 测评体系化实践_AI Agent测试框架.md)
 EOF
 
 # 3. 创建初始测试用例
@@ -343,7 +343,7 @@ print(f"🎯 Skill: {skill_name}")
 # 创建README
 readme_content = f"""# 🎯 {skill_name} Agent质量监控系统
 
-基于腾讯TEG AI Agent测评方法论的质量监控体系。
+基于AI Agent测试框架 AI Agent测评方法论的质量监控体系。
 
 ## 📁 目录结构
 
@@ -421,7 +421,7 @@ cp {BASE_DIR}/automation/test_runner.py scripts/
 ### 模板参考
 - 📄 质量日报示例: {BASE_DIR}/deployments/quality-report-generation/
 
-> **方法论来源**: 腾讯TEG《AI Agent从"Demo可用"走向"生产可靠"——测评体系化实践》
+> **方法论来源**: AI Agent测试框架《AI Agent从"Demo可用"走向"生产可靠"——测评体系化实践》
 
 ---
 

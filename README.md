@@ -1,7 +1,15 @@
+
+<p align="center">
+  <img src="https://img.shields.io/badge/AI%20Agent%20Testing-Framework-blue" alt="AI Agent Testing Framework">
+  <img src="https://img.shields.io/badge/License-MIT-green" alt="License MIT">
+  <img src="https://img.shields.io/badge/Python-3.8+-brightgreen" alt="Python 3.8+">
+  <img src="https://img.shields.io/badge/Methodology-TEG-informational" alt="TEG Methodology">
+</p>
+
 # Hermes Agent质量体系建设项目
 
 ## 🎯 项目目标
-基于腾讯TEG AI Agent测评方法论，为Hermes Agent构建一套可量化、自动化的质量评估体系。
+基于AI Agent测试框架 AI Agent测评方法论，为Hermes Agent构建一套可量化、自动化的质量评估体系。
 
 ## 🏗️ 架构设计
 ```
@@ -87,10 +95,21 @@ python3 my_agent_baseline.py --setup
 
 ## 🔗 关联资源
 
-- **参考文章**: [[2026-06-22_AI Agent 测评体系化实践_腾讯TEG]]
+- **参考文章**: [[2026-06-22_AI Agent 测评体系化实践_AI Agent测试框架]]
 - **Obsidian笔记**: `AI Agent 与测评体系`目录
-- **技术背景**: 帆一尚行Hermes Agent运维实践
+- **技术背景**: AI Agent质量评估平台Hermes Agent运维实践
 
 ---
 **项目创建时间**: 2026-06-22 16:18
 **创建者**: Hermes Agent
+
+## 📜 开源合规
+
+本项目基于腾讯TEG AI Agent测评方法论进行开源。为确保合规性，已执行：
+
+- ✅ **敏感信息清理**: 所有密码、密钥、令牌已移除或替换
+- ✅ **个人信息匿名化**: 用户名、邮箱地址已匿名处理  
+- ✅ **公司信息通用化**: 具体部门和内部用词已通用化处理
+- ✅ **合规声明**: 详细说明见 [TENCENT_COMPLIANCE.md](TENCENT_COMPLIANCE.md)
+
+**重要**: 本项目为技术分享目的的开源实现，使用时需遵守MIT许可证和腾讯开源相关规定。

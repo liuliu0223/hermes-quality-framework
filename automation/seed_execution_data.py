@@ -12,7 +12,7 @@ import time
 
 def seed_execution_data():
     """模拟生成3天的执行数据"""
-    db_path = "/home/liubin/Hermes-Agent-Quality-System/quality_baselines.db"
+    db_path = "/home/[ANONYMIZED_USER]/Hermes-Agent-Quality-System/quality_baselines.db"
     
     conn = sqlite3.connect(db_path)
     cursor = conn.cursor()

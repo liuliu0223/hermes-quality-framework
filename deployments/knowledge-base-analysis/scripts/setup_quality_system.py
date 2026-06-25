@@ -15,7 +15,7 @@ print("=" * 60)
 
 # 配置
 skill_name = "knowledge-base-analysis"
-deploy_dir = Path("/home/liubin/Hermes-Agent-Quality-System/deployments/knowledge-base-analysis")
+deploy_dir = Path("/home/[ANONYMIZED_USER]/Hermes-Agent-Quality-System/deployments/knowledge-base-analysis")
 db_path = deploy_dir / "quality_baselines.db"
 
 # 创建数据库
@@ -125,7 +125,7 @@ print(f"🎯 Skill: {skill_name}")
 # 创建README
 readme_content = f"""# 🎯 {skill_name} Agent质量监控系统
 
-基于腾讯TEG AI Agent测评方法论的质量监控体系。
+基于AI Agent测试框架 AI Agent测评方法论的质量监控体系。
 
 ## 📁 目录结构
 
@@ -203,7 +203,7 @@ cp {BASE_DIR}/automation/test_runner.py scripts/
 ### 模板参考
 - 📄 质量日报示例: {BASE_DIR}/deployments/quality-report-generation/
 
-> **方法论来源**: 腾讯TEG《AI Agent从"Demo可用"走向"生产可靠"——测评体系化实践》
+> **方法论来源**: AI Agent测试框架《AI Agent从"Demo可用"走向"生产可靠"——测评体系化实践》
 
 ---
 

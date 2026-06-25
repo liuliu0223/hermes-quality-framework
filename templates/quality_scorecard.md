@@ -1,7 +1,7 @@
 ---
 title: "Hermes Agent 质量评分卡"
 version: "1.0.0"
-methodology_reference: "腾讯TEG AI Agent测评体系"
+methodology_reference: "AI Agent测试框架 AI Agent测评体系"
 created_at: "2026-06-22"
 updated_at: "2026-06-22"
 status: "draft"
@@ -447,7 +447,7 @@ scorecard:
 
 ## 🔗 **关联资源**
 
-1. **方法论文献**: [[2026-06-22_AI Agent 测评体系化实践_腾讯TEG]]
+1. **方法论文献**: [[2026-06-22_AI Agent 测评体系化实践_AI Agent测试框架]]
 2. **测评用例模板**: `templates/test_case_template.py`
 3. **基线监控工具**: `templates/baseline_monitoring.py`
 4. **质量报告模板**: 待创建
@@ -461,4 +461,4 @@ scorecard:
 > 4. 与CI/CD流水线集成实现自动化质量门禁
 
 ---
-*评分卡版本：1.0.0 | 创建日期：2026-06-22 | 适用范围：帆一尚行所有AI Agent项目*
+*评分卡版本：1.0.0 | 创建日期：2026-06-22 | 适用范围：AI Agent质量评估平台所有AI Agent项目*

@@ -1,0 +1,46 @@
+name: Continuous Integration
+
+on:
+  push:
+    branches: [ main, develop ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    
+    steps:
+    - uses: actions/checkout@v4
+    
+    - name: Set up Python
+      uses: actions/setup-python@v4
+      with:
+        python-version: '3.9'
+    
+    - name: Install dependencies
+      run: |
+        python -m pip install --upgrade pip
+        pip install pytest black ruff
+    
+    - name: Lint with ruff
+      run: |
+        ruff check --select=E9,F63,F7,F82 --ignore=E501,W503 templates/ automation/ examples/
+    
+    - name: Format check with black
+      run: |
+        black --check --diff templates/ automation/ examples/
+    
+    - name: Verify templates
+      run: |
+        python automation/verify_templates.py
+    
+    - name: Upload test artifacts
+      uses: actions/upload-artifact@v4
+      if: always()
+      with:
+        name: test-reports
+        path: |
+          test-results/
+          coverage.xml
+        retention-days: 5

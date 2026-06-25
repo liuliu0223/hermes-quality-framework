@@ -20,14 +20,14 @@ print("🚀 质量日报生成Agent自动化测试套件")
 print("=" * 60)
 
 # 配置
-TESTS_DIR = Path("/home/liubin/Hermes-Agent-Quality-System/examples")
-RESULTS_DIR = Path("/home/liubin/Hermes-Agent-Quality-System/results")
+TESTS_DIR = Path("/home/[ANONYMIZED_USER]/Hermes-Agent-Quality-System/examples")
+RESULTS_DIR = Path("/home/[ANONYMIZED_USER]/Hermes-Agent-Quality-System/results")
 RESULTS_DIR.mkdir(parents=True, exist_ok=True)
 
-BASELINE_DB = Path("/home/liubin/Hermes-Agent-Quality-System/quality_baselines.db")
+BASELINE_DB = Path("/home/[ANONYMIZED_USER]/Hermes-Agent-Quality-System/quality_baselines.db")
 
 # 邮件配置检查
-EMAIL_CONFIG_FILE = Path("/home/liubin/.hermes/config/email_recipients.yaml")
+EMAIL_CONFIG_FILE = Path("/home/[ANONYMIZED_USER]/.hermes/config/email_recipients.yaml")
 if EMAIL_CONFIG_FILE.exists():
     print(f"✅ 邮件配置文件存在: {EMAIL_CONFIG_FILE}")
 else:

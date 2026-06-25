@@ -10,7 +10,7 @@ import yaml
 from pathlib import Path
 
 # 添加项目根目录到路径
-project_root = Path("/home/liubin/Hermes-Agent-Quality-System")
+project_root = Path("/home/[ANONYMIZED_USER]/Hermes-Agent-Quality-System")
 sys.path.insert(0, str(project_root))
 
 # 导入模板

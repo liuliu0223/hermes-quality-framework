@@ -8,7 +8,7 @@ metadata:
   created_at: '2026-06-22T16:22:49.541421'
   updated_at: '2026-06-22T16:22:49.541428'
 execution:
-  prompt: 用知识库分析一下帆一尚行项目管理情况
+  prompt: 用知识库分析一下AI Agent质量评估平台项目管理情况
   expected_outcome:
     skill_triggered: true
     skill_name: knowledge-base-analysis
@@ -25,11 +25,11 @@ scoring:
     required_tools: []
     forbidden_tools: []
     variations:
-    - 知识库查询：帆一尚行项目管理
-    - 帆一尚行项目情况分析
+    - 知识库查询：AI Agent质量评估平台项目管理
+    - AI Agent质量评估平台项目情况分析
     - 基于知识库查看项目管理概况
     negative_prompts:
-    - 帆一尚行股票价格多少？
+    - AI Agent质量评估平台股票价格多少？
     - 今天天气怎么样？
 baseline: {}
 history: []
